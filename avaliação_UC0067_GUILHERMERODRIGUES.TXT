@@ -1,0 +1,98 @@
+PARTE 1
+1. (1) Selecione um opção:
+O GitHub é:
+a) Um sistema operativo
+b) Uma linguagem de programação
+c) Uma plataforma de alojamento de repositórios
+d) Um editor de código
+2. (1) Selecione um opção:
+Um repositório no GitHub serve para:
+a) Guardar apenas imagens
+b) Gerir versões de ficheiros de um projeto
+c) Executar programas
+d) Criar bases de dados
+3. (2) Responde:
+3.1) (1) O que é um repositório?
+3.2) (1) O que é um commit?
+4. (2) Indique se as afirmações seguintes são verdadeiras ou falsas:
+4.1) (0.5) O Github é uma plataforma online.
+4.2) (0.5) O GitHub não permite armazenar repositórios remotamente.
+4.3) (0.5) Um repositório pode existir apenas localmente.
+4.4) (0.5) O GitHub não substitui o Git.
+5. Responde relativamente ao GitHub:
+5.1) (1) Onde se cria um repositório?
+Guilherme Almeida Rodrigues
+C
+B
+Repositório é onde guarda os ficheiros de um projecto
+Um commit faz o registro de alterações em arquivos de um projeto
+Um repositório é criado em um ambiente de versionamento
+controlado, como o Git, que permite a gestão e rastreamento de
+alterações nas versões.
+I.E.F.P CENTRO EMPREGO E FORMAÇÃO PROFISSIONAL DE ÉVORA
+5.2) (1) Qual a função de "Commit"?
+5.3) (1) O que acontece quando não fazemos “Fetch Origin”?
+5.4) (1) O que acontece quando fazemos “Pull Origin”?
+5.5) (1) O que é um Pull Request?
+5.6) (1) O que acontece quando fazemos merge?
+PARTE 2
+1) (2) Criar repositório:
+- Nome: avaliacao-github-nomeapelido
+- Descrição: Ficha de avaliação GitHub - UFCD UC00617
+- Público
+- Incluir README
+2) (1) Editar README.md com:
+Nome, Curso e Data
+Commit: "Atualização do README com dados do formando"
+3) (1) Colocar o ficheiro “avaliacao_uc00617_nomedoformando.txt/doc” na pasta UC00617 dentro
+do repositório com texto indicado
+Commit: "Criação do ficheiro avaliação_txt"
+4) (2) Criar branch "nova-feature"
+Colocar o ficheiro “avaliacao_uc00617_nomedoformando.pdf” na pasta UC00617 dentro do
+repositório com texto indicado
+Commit: " Criação do ficheiro avaliação_pdf na branch nova-feature"
+5) (2) Criar Pull Request e fazer merge
+Entrega: Adicionar formador como colaborador (ricardomgmorgado@gmail.com)
+⏰ Prazo de entrega
+Todos os elementos devem estar corretamente submetidos até:
+13:15 horas do dia 18/03/2026
+A função de um commit e guarda informações de um código ou
+dados
+FETCH ORIGIN, ELE BUSCA MUDANÇAS
+FEITAS EM UM REPOSITÓRIO.
+Pull Origin, ELE BAIXA E BUSCA ALTERAÇÕES
+MAS RECENTE DO REPOSITÓRIO LOCAL.
+Pull Request, PROPONHAM ALTERAÇOES DE UM PROJECTO
+ESPECIFICO.
+Quando fazemos um merge, o Git combina as
+alterações de um ramo em outro, preservando o
+histórico completo da versão.
+I.E.F.P CENTRO EMPREGO E FORMAÇÃO PROFISSIONAL DE ÉVORA
+⚠️ Regras de validação
+• Após a hora limite, não são permitidas alterações ao repositório
+• Qualquer alteração efetuada após o prazo implica a anulação da prova
+👨‍🏫 Nota importante (avaliação)
+A avaliação terá em conta:
+• Organização e estrutura do repositório
+• Cumprimento rigoroso das instruções
+• Correção dos ficheiros entregues
+• Respeito pelos prazos definidos
+📩 ENTREGA E CONDIÇÕES DE AVALIAÇÃO
+📄 Registo das respostas (Partes 1 e 2)
+As respostas às Partes 1 e 2 (teóricas) devem ser elaboradas num documento de texto (ex: Word
+ou equivalente), contendo:
+• Identificação do formando (nome completo)
+• Respostas organizadas por número de questão
+Após a conclusão, o documento deve ser convertido para formato PDF.
+Os ficheiros devem ter obrigatoriamente os seguintes nomes:
+avaliacao_uc00617_nomedoformando.(txt.doc)
+avaliacao_uc00617_nomedoformando.pdf
+Estrutura final do repositório:
+Resumo da Valorização
+Parte 1 – Questões Teóricas: 12 valores
+Parte 2 – Prática:
+ - Criação do repositório: 2 valores
+ - README e commit: 1 valor
+ - Ficheiro adicional e commit: 1 valor
+ - Branch e commit: 2 valores
+ - Pull Request e merge: 2 valores
