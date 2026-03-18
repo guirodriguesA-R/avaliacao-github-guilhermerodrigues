@@ -1,2 +1,3 @@
-# avaliacao-github-guilhermerodrigues
-Ficha de avaliação GitHub - UFCD UC00617
+Nome: Guilherme Almeida Rodrigues
+Curso: Desenvolvimento de Software
+Data: 18/03/2026
